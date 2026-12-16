@@ -49,11 +49,11 @@
     "tsutils": "^3.8.0"
   },
   "devDependencies": {
-    "@angular/cli": "22.3.0",
-    "@angular/common": "22.3.0",
-    "@angular/core": "22.3.0",
-    "@angular/forms": "22.3.0",
-    "@angular/platform-browser": "22.3.0",
+    "@angular/cli": "22.3.1",
+    "@angular/common": "22.3.3",
+    "@angular/core": "22.3.3",
+    "@angular/forms": "22.3.3",
+    "@angular/platform-browser": "22.3.3",
     "@ngrx/effects": "22.0.1",
     "@ngrx/store": "22.0.1",
     "@types/commander": "^2.12.2",
@@ -65,7 +65,7 @@
     "ts-node": "10.9.2",
     "tslint": "^5.13.0",
     "typescript": "~6.0.3",
-    "zone.js": "~0.16.3"
+    "zone.js": "~0.16.4"
   },
   "peerDependencies": {
     "@angular/common": "^22.0.0",
